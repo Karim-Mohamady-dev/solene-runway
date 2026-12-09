@@ -87,7 +87,7 @@ export const en = {
     "body": "A look goes from sketch to toile to final in the same room. The pattern cutter sits beside the seamstress, so a change is made in an hour instead of a week.",
     "body2": "We make eleven looks because that is what six people can cut, fit and finish properly in a season. Nothing is outsourced, and nothing is made twice.",
     "photoAlt": "A pattern being cut on a table",
-    "photoAlt2": "Silk being pinned on a dress form",
+    "photoAlt2": "A wire dress form in a dim studio",
     "caption": "Atelier, Downtown Cairo"
   },
   "lineup": {
@@ -267,7 +267,7 @@ const ar: Dict = {
     "body": "الإطلالة تنتقل من الرسم إلى النموذج إلى النهائي في الغرفة نفسها. قاطع الباترون يجلس بجانب الخياطة، فيُعدّل التغيير في ساعة لا أسبوع.",
     "body2": "نصنع إحدى عشرة إطلالة لأن هذا ما يستطيع ستة أشخاص قصّه وقياسه وإنهاءه بضبط في موسم. لا شيء يُنفّذ خارج الورشة، ولا شيء يُصنع مرتين.",
     "photoAlt": "باترون يُقص على طاولة",
-    "photoAlt2": "حرير يُثبّت على مانيكان",
+    "photoAlt2": "مانيكان سلكي في استوديو إضاءته خافتة",
     "caption": "الورشة، وسط البلد"
   },
   "lineup": {
